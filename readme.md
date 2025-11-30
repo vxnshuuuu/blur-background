@@ -15,7 +15,7 @@ It detects the foreground subject (face) using a Haar Cascade classifier and sel
 
 ---
 
-## 🧰 Technologies Used
+## Technologies Used
 
 - **Python 3**
 - **OpenCV (cv2)**
@@ -23,10 +23,3 @@ It detects the foreground subject (face) using a Haar Cascade classifier and sel
 - Haar Cascade Face Detection
 
 ---
-
-## 🚀 Setup & Installation
-
-### 1. Clone the repository
-```bash
-git clone https://github.com/vxnshuuuu/blur-background.git
-cd blur-background
